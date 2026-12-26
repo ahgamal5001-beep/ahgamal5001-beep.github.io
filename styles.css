@@ -233,7 +233,7 @@ h1{
   perspective:1100px;
   perspective-origin:50% 40%;
   display:flex;justify-content:center;
-  padding:8px 0 4px;
+  padding:8px 0 46px;
 }
 .tilt{
   position:relative;
@@ -309,9 +309,9 @@ h1{
   box-shadow:0 16px 30px -18px rgba(0,0,0,.9);
   color:#dae3ff;
 }
-.f1{top:-14px;inset-inline-end:-8px;transform:translateZ(58px)}
-.f2{bottom:44px;inset-inline-start:-14px;transform:translateZ(80px);color:#bff6ea;border-color:rgba(62,224,196,.35)}
-.f3{bottom:-16px;inset-inline-end:24px;transform:translateZ(44px);color:#d9c6ff;border-color:rgba(197,140,255,.35)}
+.f1{top:-14px;inset-inline-end:16px;transform:translateZ(58px)}
+.f2{bottom:-42px;inset-inline-start:-2px;transform:translateZ(80px);color:#bff6ea;border-color:rgba(62,224,196,.35)}
+.f3{bottom:-42px;inset-inline-end:-2px;transform:translateZ(44px);color:#d9c6ff;border-color:rgba(197,140,255,.35)}
 
 /* ---------- sections ---------- */
 .section{padding:56px 0}
