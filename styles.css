@@ -581,7 +581,7 @@ html[dir="rtl"] .cover-rows i{float:none}
   box-shadow:0 30px 60px -34px rgba(0,0,0,.95);
 }
 .shot-sub{
-  display:block;width:64%;margin:14px auto 0;
+  display:block;width:64%;height:auto;margin:14px auto 0;
   border-radius:12px;
   border:1px solid var(--line-strong);
   box-shadow:0 24px 50px -30px rgba(0,0,0,.95);
