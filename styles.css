@@ -422,6 +422,12 @@ h1{
 .langs p{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14.5px}
 .langs p span{color:var(--muted);font-size:13px}
 .langs i{width:1px;height:16px;background:var(--line-strong);display:inline-block;margin-inline:6px}
+.langs.learn{
+  border-style:dashed;border-color:rgba(125,150,255,.38);
+  background:linear-gradient(180deg,rgba(125,150,255,.075),rgba(125,150,255,.02));
+}
+.langs.learn>span{color:var(--brand)}
+.langs.learn strong{color:#eaf0ff;font-weight:700}
 
 /* ---------- timeline ---------- */
 .timeline{margin-top:34px;display:grid;gap:26px;position:relative}
