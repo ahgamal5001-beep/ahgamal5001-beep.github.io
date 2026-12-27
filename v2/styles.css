@@ -149,17 +149,23 @@ html.gl-off #gl { display: none; }
 .hero__title { margin: clamp(6px, 3vh, 28px) 0 0; line-height: .8; }
 .word {
   display: inline-flex; align-items: flex-start;
-  font-weight: 800; letter-spacing: -.05em; line-height: .8;
+  font-weight: 800; letter-spacing: 0; line-height: .8;
   font-size: clamp(38px, 13vw, 190px);
   color: var(--paper);
 }
-.col { display: inline-block; overflow: hidden; height: .78em; text-align: center; }
+.col {
+  display: inline-block; overflow: hidden; height: .78em;
+  width: var(--w0, 1em); margin-right: -.02em;
+  transition: width .9s cubic-bezier(.7, 0, .18, 1);
+  transition-delay: calc(var(--i) * 52ms);
+}
 .col__stack {
   display: block; transition: transform .9s cubic-bezier(.7, 0, .18, 1);
   transition-delay: calc(var(--i) * 52ms);
   will-change: transform;
 }
 .col__stack > span { display: block; height: .78em; line-height: .78em; }
+.word.is-alt .col { width: var(--w1, 1em); }
 .word.is-alt .col__stack { transform: translateY(-.78em); }
 
 .hero__foot {
