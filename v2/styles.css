@@ -427,7 +427,7 @@ html.gl-off #gl { display: none; }
     border: 1px solid rgba(244, 242, 238, .14); border-top: none;
     border-radius: 0 0 16px 16px;
     box-shadow: 0 22px 44px rgba(0, 0, 0, .5);
-    opacity: 0; visibility: hidden; transform: translateY(-8px);
+    opacity: 0; visibility: hidden; transform: translateY(-8px); pointer-events: none;
     transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s linear .22s;
   }
   .nav__links a {
@@ -439,7 +439,7 @@ html.gl-off #gl { display: none; }
   .nav__links a.is-active { color: var(--lime); background: rgba(216, 255, 62, .07); }
   .nav.is-open { border-radius: 16px 16px 0 0; }
   .nav.is-open .nav__links {
-    opacity: 1; visibility: visible; transform: translateY(0);
+    opacity: 1; visibility: visible; transform: translateY(0); pointer-events: auto;
     transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s linear 0s;
   }
   .hero { min-height: 96svh; padding-top: 78px; }
